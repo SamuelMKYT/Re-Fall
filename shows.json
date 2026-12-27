@@ -38,6 +38,9 @@
         { "name": "Holiday Finals", "text": "Two warm-ups, then a final.", "picture": "Thin Ice", "colour": "purple",
           "rounds": ["Big Fans | Tip Toe", "Tundra Run | Skyline Stumble", "Thin Ice | Hex-A-Gone | Roll Off"],
           "starts": "2020-12-27", "ends": "2021-01-07" }
+        { "name": "Random Final", "text": "a radnom final.", "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3Ml5dnwmfbDgzMLnIy8NsN6qeOHGfYn_F422_iVf0A&s", "colour": "purple",
+          "kinds": ["final"],
+          "starts": "2020-12-27", "ends": "2021-01-07" }
       ]
     }
   ]
