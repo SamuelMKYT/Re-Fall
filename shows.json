@@ -35,6 +35,8 @@
     {
       "title": "LIMITED TIME",
       "shows": [
+        { "name": "Skyline Stumble Trials", "text": "Survive Through 3 Rounds of Skyline Stumble!", "picture": "Skyline Stumble",
+          "random": 3, "rounds": ["Skyline Stumble"] },
         { "name": "Holiday Finals", "text": "Two warm-ups, then a final.", "picture": "Thin Ice", "colour": "purple",
           "rounds": ["Big Fans | Tip Toe", "Tundra Run | Skyline Stumble", "Thin Ice | Hex-A-Gone | Roll Off"],
           "starts": "2020-12-27", "ends": "2021-01-07" },
