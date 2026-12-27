@@ -25,6 +25,7 @@
     {
       "title": "QUICK SHOWS",
       "shows": [
+        { "name": "Kraken Slam Tryout", "text": "hi lol", "picture": "Kraken Slam", "rounds": ["Kraken Slam"], "starts": "2020-12-27", "ends": "2029-01-07" },
         { "name": "Lily Leapers", "text": "Bounce to the top.", "picture": "Lily Leapers", "rounds": ["Lily Leapers"], "starts": "2020-12-27", "ends": "2021-01-07" },
         { "name": "Door Dash", "text": "Pick the right door.", "picture": "Door Dash", "colour": "orange", "rounds": ["Door Dash"], "starts": "2020-12-27", "ends": "2021-01-07" },
         { "name": "Slime Climb", "text": "Don't look down.", "picture": "Slime Climb", "colour": "yellow", "rounds": ["Slime Climb"], "starts": "2020-12-27", "ends": "2021-01-07" },
