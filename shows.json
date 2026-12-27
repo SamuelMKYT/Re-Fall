@@ -16,7 +16,7 @@
       "title": "MAIN GAMES",
       "big": true,
       "shows": [
-        { "name": "Knockout", "text": "Survive Through 5 Rounds, don't get eliminated, and win the CROWN!", "picture": "https://github.com/SamuelMKYT/Re-Fall/blob/main/knockout.png",
+        { "name": "Knockout", "text": "Survive Through 5 Rounds, don't get eliminated, and win the CROWN!", "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/c/cc/Show_Knockout.png/revision/latest/scale-to-width-down/472?cb=20240723142145",
           "random": 5, "kinds": ["race", "survival", "final"], "without": ["Kraken Slam", "Ski Fall"], "starts": "2020-12-27", "ends": "9999-12-31" },
         { "name": "Race Day", "text": "Four races in a row. First to the finish!", "picture": "Door Dash", "colour": "orange",
           "random": 4, "kinds": ["race"], "without": ["Ski Fall"], "starts": "2020-12-27", "ends": "2021-01-07" }
