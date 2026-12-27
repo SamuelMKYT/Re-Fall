@@ -1,8 +1,8 @@
-// The shows your friends see in the show selector. Save this file (and upload it, once it lives online): the server
-// notices within 2 minutes, a player's game when it is started again.
+// The shows your friends see in the show selector. The server notices changes within a few minutes,
+// a player's game when it is started again.
 //
 //   name, text     what the tile says                    big    true: large tiles for this section
-//   picture        a round's name (its own art), or a link to a .png (https://...)
+//   picture        a round's name (its own art), or a link to a .png or .jpg (https://...)
 //   colour         blue, orange, purple or yellow
 //   rounds         exactly these, in order. "Hex-A-Gone | Thin Ice" plays one of the two
 //   random         or: this many random rounds. With "kinds" (race, survival, final, hunt, logic, team) and "without"
@@ -16,20 +16,20 @@
       "title": "MAIN GAMES",
       "big": true,
       "shows": [
-        { "name": "Knockout", "text": "Survive Through 5 Rounds, don't get eliminated, and win the CROWN!", "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/c/cc/Show_Knockout.png/revision/latest/scale-to-width-down/472?cb=20240723142145",
-          "random": 5, "kinds": ["race", "survival", "final"], "without": ["Kraken Slam", "Ski Fall"], "starts": "2020-12-27", "ends": "9999-12-31" },
+        { "name": "Knockout", "text": "Survive Through 5 Rounds, don't get eliminated, and win the CROWN!", "picture": "Fall Mountain",
+          "random": 5, "kinds": ["race", "survival", "final"], "without": ["Kraken Slam", "Ski Fall"] },
         { "name": "Race Day", "text": "Four races in a row. First to the finish!", "picture": "Door Dash", "colour": "orange",
-          "random": 4, "kinds": ["race"], "without": ["Ski Fall"], "starts": "2020-12-27", "ends": "2021-01-07" }
+          "random": 4, "kinds": ["race"], "without": ["Ski Fall"], "starts": "2026-12-27", "ends": "2027-01-07" }
       ]
     },
     {
       "title": "QUICK SHOWS",
       "shows": [
-        { "name": "Kraken Slam Tryout", "text": "hi lol", "picture": "Kraken Slam", "rounds": ["Kraken Slam"], "starts": "2020-12-27", "ends": "2029-01-07" },
-        { "name": "Lily Leapers", "text": "Bounce to the top.", "picture": "Lily Leapers", "rounds": ["Lily Leapers"], "starts": "2020-12-27", "ends": "2021-01-07" },
-        { "name": "Door Dash", "text": "Pick the right door.", "picture": "Door Dash", "colour": "orange", "rounds": ["Door Dash"], "starts": "2020-12-27", "ends": "2021-01-07" },
-        { "name": "Slime Climb", "text": "Don't look down.", "picture": "Slime Climb", "colour": "yellow", "rounds": ["Slime Climb"], "starts": "2020-12-27", "ends": "2021-01-07" },
-        { "name": "Airtime", "text": "Stay in the air to fill the bar.", "picture": "Airtime", "colour": "purple", "rounds": ["Airtime"], "starts": "2020-12-27", "ends": "2021-01-07" }
+        { "name": "Kraken Slam Tryout", "text": "hi lol", "picture": "Kraken Slam", "rounds": ["Kraken Slam"], "starts": "2026-12-27", "ends": "2029-01-07" },
+        { "name": "Lily Leapers", "text": "Bounce to the top.", "picture": "Lily Leapers", "rounds": ["Lily Leapers"], "starts": "2026-12-27", "ends": "2027-01-07" },
+        { "name": "Door Dash", "text": "Pick the right door.", "picture": "Door Dash", "colour": "orange", "rounds": ["Door Dash"], "starts": "2026-12-27", "ends": "2027-01-07" },
+        { "name": "Slime Climb", "text": "Don't look down.", "picture": "Slime Climb", "colour": "yellow", "rounds": ["Slime Climb"], "starts": "2026-12-27", "ends": "2027-01-07" },
+        { "name": "Airtime", "text": "Stay in the air to fill the bar.", "picture": "Airtime", "colour": "purple", "rounds": ["Airtime"], "starts": "2026-12-27", "ends": "2027-01-07" }
       ]
     },
     {
@@ -37,10 +37,10 @@
       "shows": [
         { "name": "Holiday Finals", "text": "Two warm-ups, then a final.", "picture": "Thin Ice", "colour": "purple",
           "rounds": ["Big Fans | Tip Toe", "Tundra Run | Skyline Stumble", "Thin Ice | Hex-A-Gone | Roll Off"],
-          "starts": "2020-12-27", "ends": "2021-01-07" }
-        { "name": "Random Final", "text": "a radnom final.", "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3Ml5dnwmfbDgzMLnIy8NsN6qeOHGfYn_F422_iVf0A&s", "colour": "purple",
-          "kinds": ["final"],
-          "starts": "2020-12-27", "ends": "2021-01-07" }
+          "starts": "2026-12-27", "ends": "2027-01-07" },
+        { "name": "Random Final", "text": "A random final.", "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3Ml5dnwmfbDgzMLnIy8NsN6qeOHGfYn_F422_iVf0A&s", "colour": "purple",
+          "random": 1, "kinds": ["final"],
+          "starts": "2026-12-27", "ends": "2027-01-07" }
       ]
     }
   ]
