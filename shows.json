@@ -16,7 +16,7 @@
       "title": "MAIN GAMES",
       "big": true,
       "shows": [
-        { "name": "Solo Show", "text": "Five random rounds, one crown.", "picture": "blob:https://gemini.google.com/1d59f7f6-043d-49cc-9508-340a82337d44",
+        { "name": "Knockout", "text": "Survive Through 5 Rounds, don't get eliminated, and win the CROWN!", "picture": "blob:https://gemini.google.com/1d59f7f6-043d-49cc-9508-340a82337d44",
           "random": 5, "kinds": ["race", "survival", "final"], "without": ["Kraken Slam", "Ski Fall"], "starts": "2020-12-27", "ends": "9999-12-31" },
         { "name": "Race Day", "text": "Four races in a row. First to the finish!", "picture": "Door Dash", "colour": "orange",
           "random": 4, "kinds": ["race"], "without": ["Ski Fall"], "starts": "2020-12-27", "ends": "2021-01-07" }
