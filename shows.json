@@ -1,0 +1,43 @@
+// The shows your friends see in the show selector. Save this file (and upload it, once it lives online): the server
+// notices within 2 minutes, a player's game when it is started again.
+//
+//   name, text     what the tile says                    big    true: large tiles for this section
+//   picture        a round's name (its own art), or a link to a .png (https://...)
+//   colour         blue, orange, purple or yellow
+//   rounds         exactly these, in order. "Hex-A-Gone | Thin Ice" plays one of the two
+//   random         or: this many random rounds. With "kinds" (race, survival, final, hunt, logic, team) and "without"
+//   vault          (at the top, not in a show) rounds that no show may play for now. "round <name>" in the console still can
+//   starts, ends   optional dates in UTC (Italy is 1 hour ahead in winter, 2 in summer): 2026-12-31 or 2026-12-31T20:00
+{
+  "vault": ["Tip Toe"],
+
+  "sections": [
+    {
+      "title": "RECOMMENDED",
+      "big": true,
+      "shows": [
+        { "name": "Solo Show", "text": "Five random rounds, one crown.", "picture": "Slime Climb",
+          "random": 5, "kinds": ["race", "survival", "final"], "without": ["Kraken Slam", "Ski Fall"] },
+        { "name": "Race Day", "text": "Four races in a row. First to the finish!", "picture": "Door Dash", "colour": "orange",
+          "random": 4, "kinds": ["race"], "without": ["Ski Fall"] }
+      ]
+    },
+    {
+      "title": "QUICK SHOWS",
+      "shows": [
+        { "name": "Lily Leapers", "text": "Bounce to the top.", "picture": "Lily Leapers", "rounds": ["Lily Leapers"] },
+        { "name": "Door Dash", "text": "Pick the right door.", "picture": "Door Dash", "colour": "orange", "rounds": ["Door Dash"] },
+        { "name": "Slime Climb", "text": "Don't look down.", "picture": "Slime Climb", "colour": "yellow", "rounds": ["Slime Climb"] },
+        { "name": "Airtime", "text": "Stay in the air to fill the bar.", "picture": "Airtime", "colour": "purple", "rounds": ["Airtime"] }
+      ]
+    },
+    {
+      "title": "LIMITED TIME",
+      "shows": [
+        { "name": "Holiday Finals", "text": "Two warm-ups, then a final.", "picture": "Thin Ice", "colour": "purple",
+          "rounds": ["Big Fans | Tip Toe", "Tundra Run | Skyline Stumble", "Thin Ice | Hex-A-Gone | Roll Off"],
+          "starts": "2026-12-27", "ends": "2027-01-07" }
+      ]
+    }
+  ]
+}
