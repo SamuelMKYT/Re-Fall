@@ -20,12 +20,36 @@
       "title": "MAIN",
       "big": true,
       "shows": [
-        { "name": "Knockout", "text": "Jump into a game full of Creative and Mediatonic made levels!", "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/c/cc/Show_Knockout.png/revision/latest/scale-to-width-down/472?cb=20240723142145",
-          "from": "knockout_mode", "random": 3, "kinds": ["race", "survival", "hunt", "final", "creative"],"creative": "all" }, "without": [""] },
-        { "name": "Explore", "text": "Only levels made in Creative!", "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/8/8d/Show_Explore.png/revision/latest?cb=20250920031017", "colour": "green",
-          "random": 99, "kinds": ["creative"], "creative": "all" },
-        { "name": "Race Day", "text": "Four races in a row. First to the finish!", "picture": "Door Dash", "colour": "orange",
-          "random": 4, "kinds": ["race"], "without": ["Ski Fall"], "starts": "2020-12-27", "ends": "2021-01-07" }
+        {
+          "name": "Knockout",
+          "text": "Jump into a game full of Creative and Mediatonic made levels!",
+          "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/c/cc/Show_Knockout.png/revision/latest/scale-to-width-down/472?cb=20240723142145",
+          "from": "knockout_mode",
+          "random": 3,
+          "kinds": ["race", "survival", "hunt", "final", "creative"],
+          "creative": "all",
+          "without": []
+        },
+        {
+          "name": "Explore",
+          "text": "Only levels made in Creative!",
+          "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/8/8d/Show_Explore.png/revision/latest?cb=20250920031017",
+          "colour": "blue",
+          "random": 99,
+          "kinds": ["creative"],
+          "creative": "all"
+        },
+        {
+          "name": "Race Day",
+          "text": "Four races in a row. First to the finish!",
+          "picture": "Door Dash",
+          "colour": "orange",
+          "random": 4,
+          "kinds": ["race"],
+          "without": ["Ski Fall"],
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
+        }
       ]
     },
     {
@@ -41,15 +65,33 @@
     {
       "title": "LIMITED TIME",
       "shows": [
-        { "name": "Skyline Stumble Trials", "text": "Survive Through 3 Rounds of Skyline Stumble!", "picture": "Skyline Stumble",
+        {
+          "name": "Skyline Stumble Trials",
+          "text": "Survive Through 3 Rounds of Skyline Stumble!",
+          "picture": "Skyline Stumble",
           "rounds": ["Skyline Stumble"],
-          "starts": "2020-12-27", "ends": "2021-01-07" },
-        { "name": "Holiday Finals", "text": "Two warm-ups, then a final.", "picture": "Thin Ice", "colour": "purple",
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
+        },
+        {
+          "name": "Holiday Finals",
+          "text": "Two warm-ups, then a final.",
+          "picture": "Thin Ice",
+          "colour": "purple",
           "rounds": ["Big Fans | Tip Toe", "Tundra Run | Skyline Stumble", "Thin Ice | Hex-A-Gone | Roll Off"],
-          "starts": "2020-12-27", "ends": "2021-01-07" },
-        { "name": "Random Final", "text": "A random final.", "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3Ml5dnwmfbDgzMLnIy8NsN6qeOHGfYn_F422_iVf0A&s", "colour": "purple",
-          "random": 1, "kinds": ["final"],
-          "starts": "2020-12-27", "ends": "2021-01-07" }
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
+        },
+        {
+          "name": "Random Final",
+          "text": "A random final.",
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3Ml5dnwmfbDgzMLnIy8NsN6qeOHGfYn_F422_iVf0A&s",
+          "colour": "purple",
+          "random": 1,
+          "kinds": ["final"],
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
+        }
       ]
     }
   ]
