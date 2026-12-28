@@ -1,20 +1,18 @@
-// What the shop sells. The server notices changes within a few minutes, a player's game when it is started again.
-//
-//   showBucksTimes   things that cost Show-Bucks in the real game cost that many times as much in Kudos here (800 -> 2400 with 3)
-//   pages            the pages of the shop, each with a "name" and its "sections"
-//
-//   A section:
-//   name             the small title above it
-//   every            "day" or "week": picks new things then, the same for everybody. Leave it out for a shelf that stays
-//   random           one word for each thing: costume, top, bottom, colour, pattern, face, emote, celebration, nameplate, nickname, bundle
-//   items            exactly these: a name or an id from shop-items.txt. { "item": "Night Sky", "price": 500 } has its own price (Kudos)
-//                    A bundle of your own: { "name": "My bundle", "items": ["Alien Tutu", "Night Sky"], "price": 3000 }
-//   pick             only so many of the "items", new ones every day or week
-//   sale             50 = everything in this section costs half
-//   starts, ends     "2026-12-31" or "2026-12-31T20:00" (UTC): only there in between
 {
   "showBucksTimes": 3,
   "pages": [
+   {
+      "name": "FROM THE OWNER",
+      "sections": [
+        {
+          "name": "Merry Christmas!",
+          "items": [
+            "Jolly Tree",
+            { "item": "Plinth Catch", "price": 0 }
+          ]
+        }
+      ]
+    },
     {
       "name": "Featured",
       "sections": [
@@ -43,6 +41,24 @@
           "items": [
             "Alien Tutu",
             { "item": "Night Sky", "price": 500 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Crowns",
+      "sections": [
+        {
+          "name": "For winners",
+          "every": "week",
+          "crowns": 5,
+          "random": ["costume", "costume", "costume", "top", "emote", "celebration"]
+        },
+        {
+          "name": "Always here",
+          "items": [
+            { "item": "Sonic Screwdriver", "crowns": 3 },
+            { "item": "Wind Up Robot", "crowns": 8 }
           ]
         }
       ]
