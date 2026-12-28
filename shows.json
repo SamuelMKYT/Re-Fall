@@ -23,7 +23,7 @@
         {
           "name": "Knockout",
           "text": "Jump into a game full of Creative and Mediatonic made levels!",
-          "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/c/cc/Show_Knockout.png/revision/latest/scale-to-width-down/472?cb=20240723142145",
+          "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/KnockoutMay7.png",
           "from": "knockout_mode",
           "random": 3,
           "kinds": ["race", "survival", "hunt", "final", "creative"],
@@ -33,7 +33,7 @@
         {
           "name": "Explore",
           "text": "Only levels made in Creative!",
-          "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/8/8d/Show_Explore.png/revision/latest?cb=20250920031017",
+          "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/Show_Explore.png",
           "colour": "blue",
           "random": 99,
           "kinds": ["creative"],
