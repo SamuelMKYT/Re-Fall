@@ -1,0 +1,27 @@
+// Project Re-Fall: what the launcher (Re-Fall.exe) knows. Put it next to shows.json on GitHub, together with ReFall.dll and Re-Fall.exe.
+//
+//   note         the small line at the bottom: what's new
+//   headline     the line under the big title
+//   background   a link (https://...) to the big picture behind everything, best 1920x1080 or more. Empty: just colours
+//   logo         a link to a see-through .png in place of the big RE-FALL title. Empty: the title
+//   version, dll, sha256       the mod. sha256 belongs to exactly this ReFall.dll: with another one nobody can update
+//   launcher                   the same for Re-Fall.exe itself
+{
+  "note": "Creative rounds in Knockout, bots, and a new shop",
+  "headline": "Fall Guys, the way we remember it",
+  "background": "https://cdn2.unrealengine.com/cmp-10-9keyart-16x9-clean-pg-1920x1080-52a58d7b5323.png?resize=1&w=1920",
+  "logo": "",
+
+  "version": "0.8.72",
+  "dll": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/main/ReFall.dll",
+  "sha256": "141dd23ac655acbc8e65d65570b5efdc19213cbc1ef5528ffab749ffeef34402",
+
+  "loader": "https://builds.bepinex.dev/projects/bepinex_be/755/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.755%2B3fab71a.zip",
+  "loaderBuild": "be.755",
+
+  "launcher": {
+    "version": "1.0.2",
+    "url": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/main/Re-Fall.exe",
+    "sha256": "55763d0b9bc5941c1ff69a6e8ccf7e232a5b206d58743f34935ffc32f7804f04"
+  }
+}
