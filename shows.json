@@ -54,7 +54,7 @@
     },
     {
       "title": "CLASSIC",
-      "big": true,
+      "big": false,
       "shows": [
         {
           "name": "Solos",
