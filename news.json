@@ -15,6 +15,8 @@
       "header": "NEW!",
       "text": "The original Knockout levels are back, mixed with the classic rounds.",
       "picture": "Slime Climb"
+      "starts": "2020-12-31T20:00"
+      "ends": "2021-12-31T20:00"
     },
     {
       "title": "Challenges are here",
@@ -22,6 +24,15 @@
       "text": "New ones every day. Finish them for Fame and Kudos.",
       "picture": "Door Dash",
       "button": "challenges"
+      "starts": "2020-12-31T20:00"
+      "ends": "2021-12-31T20:00"
+    },
+    {
+      "title": "A New Way To Explore Fall Guys",
+      "header": "Announcement",
+      "text": "Welcome to Project Re-Fall. We're aiming to bring back Fall Guys to it's full glory and managing it ourselves, like how Mediatonic couldn't. Have a great stay!",
+      "picture": "https://cdn2.unrealengine.com/cmp-10-9keyart-16x9-pg-4-3840x2160-28f8b8d2edcb.png?resize=1&w=1129",
+      "button": "pass"
     }
   ]
 }
