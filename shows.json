@@ -13,7 +13,7 @@
 //   vault          (at the top, not in a show) rounds that no show may play for now. "round <name>" in the console still can
 //   starts, ends   optional dates in UTC (Italy is 1 hour ahead in winter, 2 in summer): 2026-12-31 or 2026-12-31T20:00
 {
-  "vault": ["Tip Toe, Creative Testbed"],
+  "vault": ["Tip Toe", "Creative Testbed"],
 
   "sections": [
     {
@@ -61,22 +61,24 @@
           "text": "Jump into a game full of Mediatonic made levels!",
           "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/Show_Solos.png",
           "random": 3,
-          "kinds": ["race", "survival", "hunt", "final"],
+          "kinds": ["race", "survival", "hunt", "final"]
         }
-       ]
-     },
-        {
+      ]
+    },
+    {
       "title": "???",
       "shows": [
-        { "name": "Creative Testbed", 
-          "text": "hi lol", 
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4AgbcWrabg7wYpRpYmBd4cNc5QI4jv7wX__ljXiDk8Q&s=10", 
-          "rounds": ["Creative Testbed"], 
-          "starts": "2020-12-27", 
-          "ends": "2027-01-07",
+        {
+          "name": "Creative Testbed",
+          "text": "hi lol",
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4AgbcWrabg7wYpRpYmBd4cNc5QI4jv7wX__ljXiDk8Q&s=10",
+          "rounds": ["Creative Testbed"],
+          "starts": "2020-12-27",
+          "ends": "2027-01-07"
         }
-       ]
-     },
+      ]
+    },
+    {
       "title": "QUICK SHOWS",
       "shows": [
         { "name": "Kraken Slam Tryout", "text": "hi lol", "picture": "Kraken Slam", "rounds": ["Kraken Slam"], "starts": "2020-12-27", "ends": "2021-01-07" },
