@@ -1,0 +1,27 @@
+// Project Re-Fall: the newsfeed in the menu. Put this file next to shows.json (same folder on GitHub).
+// Players have new ones the next time they start their game.
+//
+//   "title", "text"    what it says
+//   "header"           the small line on top, like "NEW!" (NEWS if you leave it out)
+//   "picture"          a round's name (the game's own picture of it), or a link to a picture starting with https://
+//   "button"           where its button goes: "challenges", "pass", "customiser" or "settings". Leave it out for no button
+//   "starts", "ends"   dates, like 2026-12-31 or 2026-12-31T20:00 (UTC). Leave them out for always
+//   "pages"            for several pages: a list of { "title", "text", "picture", "button" }
+// The first one in the list is the first in the menu.
+{
+  "news": [
+    {
+      "title": "Creative rounds in Knockout",
+      "header": "NEW!",
+      "text": "The original Knockout levels are back, mixed with the classic rounds.",
+      "picture": "Slime Climb"
+    },
+    {
+      "title": "Challenges are here",
+      "header": "NEW!",
+      "text": "New ones every day. Finish them for Fame and Kudos.",
+      "picture": "Door Dash",
+      "button": "challenges"
+    }
+  ]
+}
