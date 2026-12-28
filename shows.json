@@ -60,13 +60,23 @@
           "name": "Solos",
           "text": "Jump into a game full of Mediatonic made levels!",
           "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/Show_Solos.png",
-          "from": "knockout_mode",
           "random": 3,
           "kinds": ["race", "survival", "hunt", "final"],
         }
        ]
      },
         {
+      "title": "???",
+      "shows": [
+        { "name": "Kraken Slam Tryout", 
+          "text": "hi lol", 
+          "picture": "Kraken Slam", 
+          "rounds": ["Kraken Slam"], 
+          "starts": "2020-12-27", 
+          "ends": "2021-01-07" },
+        {
+       ]
+     },
       "title": "QUICK SHOWS",
       "shows": [
         { "name": "Kraken Slam Tryout", "text": "hi lol", "picture": "Kraken Slam", "rounds": ["Kraken Slam"], "starts": "2020-12-27", "ends": "2021-01-07" },
