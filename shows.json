@@ -1,5 +1,5 @@
 {
-  "vault": ["Tip Toe, Wall Guys"],
+  "vault": ["Tip Toe"],
   "sections": [
     {
       "title": "MAIN",
@@ -13,7 +13,7 @@
           "random": 3,
           "kinds": ["race", "survival", "hunt", "final", "creative"],
           "creative": "all",
-          "without": ["Creative Testbed, Welcome To Re-Fall!"]
+          "without": ["Creative Testbed"]
         },
         {
           "name": "Explore",
