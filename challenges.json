@@ -1,0 +1,101 @@
+// Project Re-Fall: the challenges in the menu. Put this file next to shows.json (same folder on GitHub).
+// The server looks again every 2 minutes, players have new ones the next time they start their game.
+//
+// A group:
+//   "name"      its tab in the Challenges screen
+//   "every"     "day" (starts over at 00:00 UTC), "week" (Monday 00:00 UTC) or "once"
+//   "pick"      only so many of them each day or week, a different mix every time, the same for everybody. Leave it out for all
+//   "starts", "ends"   dates, like 2026-12-31 or 2026-12-31T20:00 (UTC). Leave them out for always
+//
+// A challenge:
+//   "text"      what it says. {0} is the number from "times"
+//   "do"        "play" a round, "qualify" from a round, "lose" a round, "win" a show, or finish a "show" (won or knocked out)
+//   "times"     how often
+//   "kind"      only rounds of this kind count: "race", "survival", "hunt", "final" or "creative"
+//   "round"     only this round counts, like "Door Dash"
+//   "fame" or "kudos"   the reward (the menu shows one of them, with both it shows the Fame)
+//   "rarity"    its colour: "common", "uncommon", "rare", "epic" or "legendary"
+//   "id"        only if you want to change the text later and keep everyone's progress
+{
+  "groups": [
+    {
+      "name": "Daily",
+      "every": "day",
+      "pick": 3,
+      "challenges": [
+        {
+          "text": "Play {0} rounds",
+          "do": "play",
+          "times": 5,
+          "fame": 1000
+        },
+        {
+          "text": "Qualify from {0} rounds",
+          "do": "qualify",
+          "times": 3,
+          "fame": 1500,
+          "rarity": "uncommon"
+        },
+        {
+          "text": "Qualify from {0} races",
+          "do": "qualify",
+          "kind": "race",
+          "times": 2,
+          "fame": 1500,
+          "rarity": "uncommon"
+        },
+        {
+          "text": "Play {0} Creative rounds",
+          "do": "play",
+          "kind": "creative",
+          "times": 2,
+          "fame": 1500,
+          "rarity": "rare"
+        },
+        {
+          "text": "Reach {0} finals",
+          "do": "play",
+          "kind": "final",
+          "times": 2,
+          "kudos": 150,
+          "rarity": "epic"
+        },
+        {
+          "text": "Win a show",
+          "do": "win",
+          "times": 1,
+          "kudos": 200,
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "name": "Weekly",
+      "every": "week",
+      "challenges": [
+        {
+          "text": "Play {0} rounds this week",
+          "do": "play",
+          "times": 30,
+          "fame": 6000,
+          "rarity": "rare"
+        },
+        {
+          "text": "Win {0} shows",
+          "do": "win",
+          "times": 5,
+          "kudos": 1000,
+          "rarity": "legendary"
+        },
+        {
+          "text": "Qualify from Door Dash",
+          "do": "qualify",
+          "round": "Door Dash",
+          "times": 1,
+          "fame": 2500,
+          "rarity": "epic"
+        }
+      ]
+    }
+  ]
+}
