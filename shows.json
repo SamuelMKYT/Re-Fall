@@ -32,7 +32,7 @@
         },
         {
           "name": "Explore",
-          "text": "Only levels made in Creative!",
+          "text": "Play creative levels continuously until ready to collect rewards. Levels are non-curated and always refreshing.",
           "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/Show_Explore.png",
           "colour": "blue",
           "random": 99,
