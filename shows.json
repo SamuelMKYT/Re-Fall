@@ -63,8 +63,6 @@
           "from": "knockout_mode",
           "random": 3,
           "kinds": ["race", "survival", "hunt", "final"],
-          "creative": "",
-          "without": ["Creative Testbed"]
         }
        ]
      },
