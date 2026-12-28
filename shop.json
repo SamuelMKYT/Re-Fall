@@ -1,18 +1,6 @@
 {
   "showBucksTimes": 3,
   "pages": [
-   {
-      "name": "FROM THE OWNER",
-      "sections": [
-        {
-          "name": "Merry Christmas!",
-          "items": [
-            "Jolly Tree",
-            { "item": "Plinth Catch", "price": 0 }
-          ]
-        }
-      ]
-    },
     {
       "name": "Featured",
       "sections": [
