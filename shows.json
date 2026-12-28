@@ -6,6 +6,10 @@
 //   colour         blue, orange, purple or yellow
 //   rounds         exactly these, in order. "Hex-A-Gone | Thin Ice" plays one of the two
 //   random         or: this many random rounds. With "kinds" (race, survival, final, hunt, logic, team) and "without"
+//   from           with "random": the round pool of one of the game's own shows. "knockout_mode" is the original Knockout,
+//                  Creative levels included: an opener first, then fillers, then a final
+//   creative       Creative levels among the random ones: "all", or share codes. "creative_chance": 35 is how many percent
+//                  of the rounds before the final. Only Creative levels: "kinds": ["creative"]. A share code also works in "rounds"
 //   vault          (at the top, not in a show) rounds that no show may play for now. "round <name>" in the console still can
 //   starts, ends   optional dates in UTC (Italy is 1 hour ahead in winter, 2 in summer): 2026-12-31 or 2026-12-31T20:00
 {
@@ -13,11 +17,13 @@
 
   "sections": [
     {
-      "title": "MAIN GAMES",
+      "title": "MAIN",
       "big": true,
       "shows": [
-        { "name": "Knockout", "text": "Survive Through 5 Rounds, don't get eliminated, and win the CROWN!", "picture": "Fall Mountain",
-          "random": 5, "kinds": ["race", "survival", "final"], "without": ["Kraken Slam", "Ski Fall"] },
+        { "name": "Knockout", "text": "Jump into a game full of Creative and Mediatonic made levels!", "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/c/cc/Show_Knockout.png/revision/latest/scale-to-width-down/472?cb=20240723142145",
+          "from": "knockout_mode", "random": 3, "kinds": ["race", "survival", "hunt", "final", "creative"],"creative": "all" }, "without": [""] },
+        { "name": "Explore", "text": "Only levels made in Creative!", "picture": "https://static.wikia.nocookie.net/fallguysultimateknockout_gamepedia_en/images/8/8d/Show_Explore.png/revision/latest?cb=20250920031017", "colour": "green",
+          "random": 99, "kinds": ["creative"], "creative": "all" },
         { "name": "Race Day", "text": "Four races in a row. First to the finish!", "picture": "Door Dash", "colour": "orange",
           "random": 4, "kinds": ["race"], "without": ["Ski Fall"], "starts": "2020-12-27", "ends": "2021-01-07" }
       ]
@@ -25,7 +31,7 @@
     {
       "title": "QUICK SHOWS",
       "shows": [
-        { "name": "Kraken Slam Tryout", "text": "hi lol", "picture": "Kraken Slam", "rounds": ["Kraken Slam"], "starts": "2026-12-27", "ends": "2029-01-07" },
+        { "name": "Kraken Slam Tryout", "text": "hi lol", "picture": "Kraken Slam", "rounds": ["Kraken Slam"], "starts": "2020-12-27", "ends": "2021-01-07" },
         { "name": "Lily Leapers", "text": "Bounce to the top.", "picture": "Lily Leapers", "rounds": ["Lily Leapers"], "starts": "2020-12-27", "ends": "2021-01-07" },
         { "name": "Door Dash", "text": "Pick the right door.", "picture": "Door Dash", "colour": "orange", "rounds": ["Door Dash"], "starts": "2020-12-27", "ends": "2021-01-07" },
         { "name": "Slime Climb", "text": "Don't look down.", "picture": "Slime Climb", "colour": "yellow", "rounds": ["Slime Climb"], "starts": "2020-12-27", "ends": "2021-01-07" },
@@ -37,12 +43,13 @@
       "shows": [
         { "name": "Skyline Stumble Trials", "text": "Survive Through 3 Rounds of Skyline Stumble!", "picture": "Skyline Stumble",
           "rounds": ["Skyline Stumble"] },
+          "starts": "2020-12-27", "ends": "2021-01-07" },
         { "name": "Holiday Finals", "text": "Two warm-ups, then a final.", "picture": "Thin Ice", "colour": "purple",
           "rounds": ["Big Fans | Tip Toe", "Tundra Run | Skyline Stumble", "Thin Ice | Hex-A-Gone | Roll Off"],
           "starts": "2020-12-27", "ends": "2021-01-07" },
         { "name": "Random Final", "text": "A random final.", "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3Ml5dnwmfbDgzMLnIy8NsN6qeOHGfYn_F422_iVf0A&s", "colour": "purple",
           "random": 1, "kinds": ["final"],
-          "starts": "2026-12-27", "ends": "2027-01-07" }
+          "starts": "2020-12-27", "ends": "2021-01-07" }
       ]
     }
   ]
