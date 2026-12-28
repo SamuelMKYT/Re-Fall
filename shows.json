@@ -1,20 +1,5 @@
-// The shows your friends see in the show selector. The server notices changes within a few minutes,
-// a player's game when it is started again.
-//
-//   name, text     what the tile says                    big    true: large tiles for this section
-//   picture        a round's name (its own art), or a link to a .png or .jpg (https://...)
-//   colour         blue, orange, purple or yellow
-//   rounds         exactly these, in order. "Hex-A-Gone | Thin Ice" plays one of the two
-//   random         or: this many random rounds. With "kinds" (race, survival, final, hunt, logic, team) and "without"
-//   from           with "random": the round pool of one of the game's own shows. "knockout_mode" is the original Knockout,
-//                  Creative levels included: an opener first, then fillers, then a final
-//   creative       Creative levels among the random ones: "all", or share codes. "creative_chance": 35 is how many percent
-//                  of the rounds before the final. Only Creative levels: "kinds": ["creative"]. A share code also works in "rounds"
-//   vault          (at the top, not in a show) rounds that no show may play for now. "round <name>" in the console still can
-//   starts, ends   optional dates in UTC (Italy is 1 hour ahead in winter, 2 in summer): 2026-12-31 or 2026-12-31T20:00
 {
   "vault": ["Tip Toe"],
-
   "sections": [
     {
       "title": "MAIN",
@@ -37,7 +22,8 @@
           "colour": "blue",
           "random": 99,
           "kinds": ["creative"],
-          "creative": "all"
+          "creative": "all",
+          "endless": true
         },
         {
           "name": "Race Day",
@@ -74,18 +60,56 @@
           "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4AgbcWrabg7wYpRpYmBd4cNc5QI4jv7wX__ljXiDk8Q&s=10",
           "rounds": ["Creative Testbed"],
           "starts": "2020-12-27",
-          "ends": "2027-01-07"
+          "ends": "2021-01-07"
         }
       ]
     },
     {
       "title": "QUICK SHOWS",
       "shows": [
-        { "name": "Kraken Slam Tryout", "text": "hi lol", "picture": "Kraken Slam", "rounds": ["Kraken Slam"], "starts": "2020-12-27", "ends": "2021-01-07" },
-        { "name": "Lily Leapers", "text": "Bounce to the top.", "picture": "Lily Leapers", "rounds": ["Lily Leapers"], "starts": "2020-12-27", "ends": "2021-01-07" },
-        { "name": "Door Dash", "text": "Pick the right door.", "picture": "Door Dash", "colour": "orange", "rounds": ["Door Dash"], "starts": "2020-12-27", "ends": "2021-01-07" },
-        { "name": "Slime Climb", "text": "Don't look down.", "picture": "Slime Climb", "colour": "yellow", "rounds": ["Slime Climb"], "starts": "2020-12-27", "ends": "2021-01-07" },
-        { "name": "Airtime", "text": "Stay in the air to fill the bar.", "picture": "Airtime", "colour": "purple", "rounds": ["Airtime"], "starts": "2020-12-27", "ends": "2021-01-07" }
+        {
+          "name": "Kraken Slam Tryout",
+          "text": "hi lol",
+          "picture": "Kraken Slam",
+          "rounds": ["Kraken Slam"],
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
+        },
+        {
+          "name": "Lily Leapers",
+          "text": "Bounce to the top.",
+          "picture": "Lily Leapers",
+          "rounds": ["Lily Leapers"],
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
+        },
+        {
+          "name": "Door Dash",
+          "text": "Pick the right door.",
+          "picture": "Door Dash",
+          "colour": "orange",
+          "rounds": ["Door Dash"],
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
+        },
+        {
+          "name": "Slime Climb",
+          "text": "Don't look down.",
+          "picture": "Slime Climb",
+          "colour": "yellow",
+          "rounds": ["Slime Climb"],
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
+        },
+        {
+          "name": "Airtime",
+          "text": "Stay in the air to fill the bar.",
+          "picture": "Airtime",
+          "colour": "purple",
+          "rounds": ["Airtime"],
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
+        }
       ]
     },
     {
