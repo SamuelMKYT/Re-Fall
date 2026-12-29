@@ -1,6 +1,7 @@
 {
   "matchmaking": 25,
   "players": 16,
+  "background": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/ShowSelectorFallForever.png",
   "bots": true,
   "vault": ["Tip Toe", "Welcome To Re-Fall!"],
   // Levels players publish in Creative go into Explore: true = straight away, "approve" = you look first (server console: maps, approve, remove), false = off
