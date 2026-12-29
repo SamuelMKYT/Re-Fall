@@ -207,8 +207,8 @@
           "text": "Avoid Kraken Tentacles and don’t fall into the Water!",
           "picture": "Kraken Slam",
           "rounds": ["Kraken Slam"],
-          "starts": "2021-12-27",
-          "ends": "2029-01-07"
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
         },
         {
           "name": "Lily Leapers",
@@ -216,8 +216,8 @@
           "text": "Use the drums to bounce to the finish line!",
           "picture": "Lily Leapers",
           "rounds": ["Lily Leapers"],
-          "starts": "2021-12-27",
-          "ends": "2029-01-07"
+          "starts": "2020-12-27",
+          "ends": "2021-01-07"
         },
         {
           "name": "Door Dash",
