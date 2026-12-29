@@ -1,14 +1,22 @@
 {
-  "matchmaking": 30,
-  "players": 32,
-  "bots": true,
+  "matchmaking": 15,
+  "players": 16,
+  "bots": false,
   "vault": ["Tip Toe", "Welcome To Re-Fall!"],
   // Levels players publish in Creative go into Explore: true = straight away, "approve" = you look first (server console: maps, approve, remove), false = off
   "uploads": true,
   // Only Re-Fall: whoever has other DLLs in BepInEx, or an older version than this, can't play
   "anticheat": true,
-  "min_version": "0.8.78",
+  "min_version": "0.8.81",
   "allow_dlls": [],
+  // The little labels on the shows. "text", and if you want "icon": a link to a small square see-through .png (128x128). Then write
+  // "tags": ["popular", "classic"] into a show. Up to 4 a show; the game has room for ONE with a picture (the first), the others are just text.
+  "tags": {
+    "popular": { "text": "Chill", "icon": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/main/ShowTag_Chill.png" },
+    "new":     { "text": "New!", "icon": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/main/event_token.png" },
+    "limited": { "text": "Limited Time", "icon": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/main/ShowTag_Refreshes.png" },
+    "creative": { "text": "Creative", "icon": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/main/ShowTag_Creative.png" }
+  },
   // The rounds the shows pick from. Take lines out or put some in: a round's name ("Door Dash"), its id, or a share code. A line that's
   // there twice comes twice as often. Your own pool: give it a name here and write "pool": "that name" into a show.
   "pools": {
@@ -116,6 +124,7 @@
       "shows": [
         {
           "name": "Knockout",
+          "tags": ["new", "creative"],
           "bots": false,
           "text": "Jump into a game full of Creative and Mediatonic made levels!",
           "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/KnockoutMay7.png",
@@ -128,6 +137,7 @@
         },
         {
           "name": "Explore",
+          "tags": ["chill", "creative"],
           "bots": false,
           "text": "Play creative levels continuously until ready to collect rewards. Levels are non-curated and always refreshing.",
           "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/Show_Explore.png",
@@ -157,6 +167,7 @@
       "shows": [
         {
           "name": "Solos",
+          "tags": ["new"],
           "bots": true,
           "text": "Jump into a game full of Mediatonic made levels!",
           "pool": "Solos",
