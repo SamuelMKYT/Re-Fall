@@ -26,7 +26,7 @@
     },
     {
       "name": "Classic Fall Guys",
-      "on": false,
+      "on": true,
       "physics": { "fall_forever": false }          // the old jump and running, without Fall Forever's
     }
   ]
