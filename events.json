@@ -6,15 +6,16 @@
   "events": [
     {
       "name": "Double Fame Weekend",
-      "on": true,                                  // true switches it on
-      "days": [ ],               // leave it out: every day
-      "fame": 10,
+      "on": false,                                  // true switches it on
+      "days": ["saturday", "sunday"],               // leave it out: every day
+      "fame": 2,
       "kudos": 2
     },
     {
       "name": "360 Dive Party",
-      "on": true,
+      "on": false,
       "starts": "2026-01-08T17:00",
+      "starts": "2027-01-08T17:00",
       "ends": "2027-01-10T22:00",
       "shows": [],                           // leave it out: every show
       "physics": { "dive_turn": 250, "dive": 1.0 }
@@ -22,7 +23,7 @@
     {
       "name": "Moon Jump",
       "on": false,
-      "physics": { }
+      "physics": { "jump": 1.3, "gravity": 0.6 }
     },
     {
       "name": "Classic Fall Guys",
