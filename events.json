@@ -16,7 +16,7 @@
       "on": true,
       "starts": "2026-01-08T17:00",
       "ends": "2027-01-10T22:00",
-      "shows": [Solo],                           // leave it out: every show
+      "shows": [],                           // leave it out: every show
       "physics": { "dive_turn": 250, "dive": 1.0 }
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "Classic Fall Guys",
       "on": true,
-      "shows": [Solo],
+      "shows": [],
       "physics": { "fall_forever": false }          // the old jump and running, without Fall Forever's
     }
   ]
