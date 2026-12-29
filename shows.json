@@ -1,7 +1,7 @@
 {
-  "matchmaking": 15,
+  "matchmaking": 25,
   "players": 16,
-  "bots": false,
+  "bots": true,
   "vault": ["Tip Toe", "Welcome To Re-Fall!"],
   // Levels players publish in Creative go into Explore: true = straight away, "approve" = you look first (server console: maps, approve, remove), false = off
   "uploads": true,
