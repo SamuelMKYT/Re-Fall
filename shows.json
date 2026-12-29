@@ -3,7 +3,7 @@
   "players": 16,
   "background": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/ShowSelector.png",
   "bots": true,
-  "vault": ["Tip Toe", "Welcome To Re-Fall!"],
+  "vault": ["Tip Toe", "Welcome To Re-Fall!", "Snowball Survival"],
   // Levels players publish in Creative go into Explore: true = straight away, "approve" = you look first (server console: maps, approve, remove), false = off
   "uploads": true,
   // Only Re-Fall: whoever has other DLLs in BepInEx, or an older version than this, can't play
