@@ -118,6 +118,10 @@
       "round_penguin_solos_40",            // PEGWIN POOL PARTY
     ]
   },
+  "tabs": {
+    "MAIN": { "background": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/ShowSelector.png" },
+    "PRACTICE": { "background": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/ShowSelectorPractice.png" }
+  },
   "sections": [
     {
       "title": "MAIN",
@@ -193,25 +197,27 @@
       ]
     },
     {
-      "title": "QUICK SHOWS",
+      "tab": "PRACTICE",
+      "title": "COMPETITIVE",
+      "big": true,
       "shows": [
         {
-          "name": "Kraken Slam Tryout",
-          "bots": true,
-          "text": "hi lol",
+          "name": "Kraken Slam",
+          "bots": false,
+          "text": "Avoid Kraken Tentacles and don’t fall into the Water!",
           "picture": "Kraken Slam",
           "rounds": ["Kraken Slam"],
-          "starts": "2020-12-27",
-          "ends": "2021-01-07"
+          "starts": "2021-12-27",
+          "ends": "2029-01-07"
         },
         {
           "name": "Lily Leapers",
-          "bots": true,
-          "text": "Bounce to the top.",
+          "bots": false,
+          "text": "Use the drums to bounce to the finish line!",
           "picture": "Lily Leapers",
           "rounds": ["Lily Leapers"],
-          "starts": "2020-12-27",
-          "ends": "2021-01-07"
+          "starts": "2021-12-27",
+          "ends": "2029-01-07"
         },
         {
           "name": "Door Dash",
@@ -246,6 +252,7 @@
       ]
     },
     {
+      "tab": "LIMITED TIME",
       "title": "LIMITED TIME",
       "shows": [
         {
