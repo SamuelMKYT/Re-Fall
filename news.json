@@ -33,6 +33,12 @@
       "text": "Welcome to Project Re-Fall. We're aiming to bring back Fall Guys to it's full glory and managing it ourselves, like how Mediatonic couldn't. Have a great stay!",
       "picture": "https://cdn2.unrealengine.com/cmp-10-9keyart-16x9-pg-4-3840x2160-28f8b8d2edcb.png?resize=1&w=1129",
       "button": "pass"
+    },
+    {
+      "title": "LIVE EVENT",
+      "header": "TESTING",
+      "text": "Welcome to our first LIVE event! We have activated 360 diving and old physics back to the game, give it a shot in Solos now!",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU01z4VUq8b5t5AOChspZ9mjAmfoVByT9gPVua2EhIUflRXi4rlCWpq_Z4&s=10",
     }
   ]
 }
