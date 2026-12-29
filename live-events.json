@@ -8,8 +8,8 @@
       "starts": "2026-12-29",
       "ends": "2027-01-12T20:00",
       "background": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/EverGreen.png",
-      "costume": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/event_empty.png",
-      "icon": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/findurfall.png",
+      "costume": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/findurfall.png",
+      "icon": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/event_token.png",
       "challenges": [
         { "title": "Warm Up", "text": "Play {0} rounds", "do": "play", "times": 5, "points": 100 },
         { "title": "On A Roll", "text": "Qualify from {0} rounds", "do": "qualify", "times": 5, "points": 200 },
