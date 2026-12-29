@@ -13,7 +13,7 @@
     },
     {
       "name": "360 Dive Party",
-      "on": true,
+      "on": false,
       "starts": "2026-01-08T17:00",
       "ends": "2027-01-10T22:00",
       "shows": [],                           // leave it out: every show
@@ -26,7 +26,7 @@
     },
     {
       "name": "Classic Fall Guys",
-      "on": true,
+      "on": false,
       "physics": { "fall_forever": false }          // the old jump and running, without Fall Forever's
     }
   ]
