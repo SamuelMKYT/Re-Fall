@@ -3,8 +3,8 @@
 // Same id = just a change to this pass, nobody loses Fame. Players see changes the next time they start the game.
 {
   "id": "famepass_10",
-  // "name": "SUMMER PASS",
-  // "ends": "2027-03-01",
+  "name": "Fame Pass 1",
+  "ends": "2027-03-01",
   "tiers": [
     { "fame": 1800, "item": "pattern_s10_7_sunandmoonandstars" },
     { "fame": 5800, "kudos": 600 },
