@@ -13,8 +13,8 @@
     },
     {
       "name": "360 Dive Party",
-      "on": true,
-      "starts": "2026-01-08T17:00",
+      "on": false,
+      "starts": "2027-01-08T17:00",
       "ends": "2027-01-10T22:00",
       "shows": [],                           // leave it out: every show
       "physics": { "dive_turn": 300, "dive": 1.0 }
