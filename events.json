@@ -13,16 +13,16 @@
     },
     {
       "name": "360 Dive Party",
-      "on": false,
-      "starts": "2027-01-08T17:00",
+      "on": true,
+      "starts": "2026-01-08T17:00",
       "ends": "2027-01-10T22:00",
       "shows": [],                           // leave it out: every show
       "physics": { "dive_turn": 250, "dive": 1.0 }
     },
     {
       "name": "Moon Jump",
-      "on": false,
-      "physics": { "jump": 1.3, "gravity": 0.6 }
+      "on": true,
+      "physics": { "jump": 1.7, "gravity": 0.6 }
     },
     {
       "name": "Classic Fall Guys",
