@@ -6,9 +6,9 @@
   "events": [
     {
       "name": "Double Fame Weekend",
-      "on": false,                                  // true switches it on
-      "days": ["saturday", "sunday"],               // leave it out: every day
-      "fame": 2,
+      "on": true,                                  // true switches it on
+      "days": [ ],               // leave it out: every day
+      "fame": 10,
       "kudos": 2
     },
     {
@@ -22,7 +22,7 @@
     {
       "name": "Moon Jump",
       "on": true,
-      "physics": { "jump": 2.0 }
+      "physics": { }
     },
     {
       "name": "Classic Fall Guys",
