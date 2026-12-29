@@ -1,5 +1,114 @@
 {
-  "vault": ["Tip Toe"],
+  "matchmaking": 30,
+  "players": 32,
+  "bots": true,
+  "vault": ["Tip Toe", "Welcome To Re-Fall!"],
+  // Levels players publish in Creative go into Explore: true = straight away, "approve" = you look first (server console: maps, approve, remove), false = off
+  "uploads": true,
+  // Only Re-Fall: whoever has other DLLs in BepInEx, or an older version than this, can't play
+  "anticheat": true,
+  "min_version": "0.8.78",
+  "allow_dlls": [],
+  // The rounds the shows pick from. Take lines out or put some in: a round's name ("Door Dash"), its id, or a share code. A line that's
+  // there twice comes twice as often. Your own pool: give it a name here and write "pool": "that name" into a show.
+  "pools": {
+    "Knockout": [
+      "knockout_fp10_opener_1",            // BLASTGON
+      "knockout_fp10_opener_2",            // SNOWBALL SURVIVAL
+      "knockout_fp10_opener_3",            // BIG SHOTS
+      "knockout_fp10_opener_4",            // BLAST BALL
+      "knockout_fp10_opener_5",            // Eduardo Escapades
+      "knockout_fp10_opener_6",            // Fall Royale
+      "knockout_fp10_opener_7",            // TAIL TAG
+      "knockout_fp10_opener_8",            // LEADING LIGHT
+      "knockout_fp10_opener_9",            // FULL TILT
+      "knockout_fp10_opener_10",           // Winter Games
+      "knockout_fp10_opener_11",           // NAUTICAL SHAMBLE
+      "knockout_fp10_opener_12",           // Webbed Heights
+      "knockout_fp10_opener_13",           // OBSIDIAN PEAK
+      "knockout_fp10_opener_14",           // EXTRA-BEANESTIAL
+      "knockout_fp10_opener_15",           // Speed Attack
+      "knockout_fp10_opener_16",           // Classico
+      "knockout_fp10_opener_17",           // THE WHIRLYGIG
+      "knockout_fp10_filler_1",            // Lake in the mountains
+      "knockout_fp10_filler_2",            // MEOW-FO ROYALE
+      "knockout_fp10_filler_3",            // JUMP CLUB
+      "knockout_fp10_filler_4",            // THE SWIVELLER
+      "knockout_fp10_filler_5",            // Lava on the Rhino
+      "knockout_fp10_filler_6",            // VOLLEYFALL
+      "knockout_fp10_filler_7",            // KRAKEN SLAM
+      "knockout_fp10_filler_8",            // HOOPSIE DAISY
+      "knockout_fp10_filler_9",            // AIRTIME
+      "knockout_fp10_filler_10",           // Heat 'n' Balance
+      "knockout_fp10_filler_11",           // Dual Climb
+      "knockout_fp10_filler_12",           // VIRTUAL VISTA!
+      "knockout_fp10_filler_13",           // THE JUKEBOX
+      "knockout_fp10_filler_14",           // Space Fall
+      "knockout_fp10_filler_15",           // HOVERBOARD HEROES
+      "knockout_fp10_final_1",             // LOST TEMPLE
+      "knockout_fp10_final_2",             // ROLL OFF
+      "knockout_fp10_final_3",             // FALL MOUNTAIN
+      "knockout_fp10_final_4",             // Trampillas Tramposas
+      "knockout_fp10_final_5",             // Rollin' Ruins
+      "knockout_fp10_final_6",             // ジゴクブラボ2
+      "knockout_fp10_final_7",             // Hex-a-spectre
+      "knockout_fp10_final_8",             // FAN-SIEGE ROTATION
+    ],
+    "Solos": [
+      "round_gauntlet_01_40",              // HIT PARADE
+      "round_gauntlet_02_40",              // DIZZY HEIGHTS
+      "round_gauntlet_03_40",              // THE WHIRLYGIG
+      "round_door_dash_40",                // DOOR DASH
+      "round_chompchomp_40",               // GATE CRASH
+      "round_biggestfan_40",               // BIG FANS
+      "round_gauntlet_05_40",              // TUNDRA RUN
+      "round_gauntlet_06_40",              // SKYLINE STUMBLE
+      "round_drumtop_40",                  // LILY LEAPERS
+      "round_gauntlet_07_40",              // TREETOP TUMBLE
+      "round_see_saw_360_40",              // FULL TILT
+      "round_gauntlet_08_40",              // PARTY PROMENADE
+      "round_gauntlet_09_40",              // TRACK ATTACK
+      "round_slide_chute_40",              // SPEED SLIDER
+      "round_pipedup_40",                  // PIPE DREAM
+      "round_block_party_40",              // BLOCK     PARTY
+      "round_jump_club_40",                // JUMP CLUB
+      "round_tunnel_40",                   // ROLL OUT
+      "round_lava_40",                     // SLIME CLIMB
+      "round_tip_toe_40",                  // TIP TOE
+      "round_hoops_blockade_solo_40",      // HOOPSIE LEGENDS
+      "round_snowballsurvival_40",         // SNOWBALL SURVIVAL
+      "round_robotrampage_arena_2_40",     // STOMPIN' GROUND
+      "round_follow-the-leader_40",        // LEADING LIGHT
+      "round_spin_ring_40",                // THE SWIVELLER
+      "round_blastballruins_40",           // BLASTLANTIS
+      "round_floor_fall_mini_40",          // HEX-A-GONE
+      "round_jump_showdown_40",            // JUMP SHOWDOWN
+      "round_tunnel_final_40",             // ROLL OFF
+      "round_thin_ice_mini_40",            // THIN ICE
+      "round_crown_maze_40",               // LOST TEMPLE
+      "round_blastball_arenasurvival_40",  // BLAST BALL
+      "round_hexaring_40",                 // HEX-A-RING
+      "round_hexsnake_40",                 // HEX-A-TERRESTRIAL
+      "round_kraken_attack_40",            // KRAKEN SLAM
+      "round_fall_mountain_hub_complete_40", // FALL MOUNTAIN
+      "round_airtime_40",                  // AIRTIME
+      "round_hoverboardsurvival_40",       // HOVERBOARD HEROES
+      "round_wall_guys_40",                // WALL GUYS
+      "round_ffa_button_bashers_40_pl_vault", // FRANTIC FACTORY
+      "round_match_fall_40_pl_vault",      // PERFECT MATCH
+      "round_royal_rumble_40_pl_vault",    // ROYAL FUMBLE
+      "round_starlink_40_pl_vault",        // STARCHART
+      "round_tail_tag_40",                 // TAIL TAG
+      "round_fruitpunch_40",               // BIG SHOTS
+      "round_dodge_fall_40",               // FRUIT CHUTE
+      "round_shortcircuit_40",             // SHORT CIRCUIT
+      "round_1v1_volleyfall_40",           // VOLLEYFALL
+      "round_slimeclimb_2_40",             // THE SLIMESCRAPER
+      "round_1v1_button_basher_40",        // BUTTON BASHERS
+      "round_fruit_bowl_40",               // SUM FRUIT
+      "round_penguin_solos_40",            // PEGWIN POOL PARTY
+    ]
+  },
   "sections": [
     {
       "title": "MAIN",
@@ -7,16 +116,19 @@
       "shows": [
         {
           "name": "Knockout",
+          "bots": false,
           "text": "Jump into a game full of Creative and Mediatonic made levels!",
           "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/KnockoutMay7.png",
           "from": "knockout_mode",
+          "pool": "Knockout",
           "random": 3,
           "kinds": ["race", "survival", "hunt", "final", "creative"],
           "creative": "all",
-          "without": ["Creative Testbed, Welcome To Re-Fall!"]
+          "without": ["Creative Testbed", "Welcome To Re-Fall!"]
         },
         {
           "name": "Explore",
+          "bots": false,
           "text": "Play creative levels continuously until ready to collect rewards. Levels are non-curated and always refreshing.",
           "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/Show_Explore.png",
           "colour": "blue",
@@ -27,6 +139,7 @@
         },
         {
           "name": "Race Day",
+          "bots": true,
           "text": "Four races in a row. First to the finish!",
           "picture": "Door Dash",
           "colour": "orange",
@@ -44,7 +157,9 @@
       "shows": [
         {
           "name": "Solos",
+          "bots": true,
           "text": "Jump into a game full of Mediatonic made levels!",
+          "pool": "Solos",
           "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/Show_Solos.png",
           "random": 3,
           "kinds": ["race", "survival", "hunt", "final"]
@@ -56,6 +171,7 @@
       "shows": [
         {
           "name": "Creative Testbed",
+          "bots": false,
           "text": "hi lol",
           "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4AgbcWrabg7wYpRpYmBd4cNc5QI4jv7wX__ljXiDk8Q&s=10",
           "rounds": ["Creative Testbed"],
@@ -69,6 +185,7 @@
       "shows": [
         {
           "name": "Kraken Slam Tryout",
+          "bots": true,
           "text": "hi lol",
           "picture": "Kraken Slam",
           "rounds": ["Kraken Slam"],
@@ -77,6 +194,7 @@
         },
         {
           "name": "Lily Leapers",
+          "bots": true,
           "text": "Bounce to the top.",
           "picture": "Lily Leapers",
           "rounds": ["Lily Leapers"],
@@ -85,6 +203,7 @@
         },
         {
           "name": "Door Dash",
+          "bots": true,
           "text": "Pick the right door.",
           "picture": "Door Dash",
           "colour": "orange",
@@ -94,6 +213,7 @@
         },
         {
           "name": "Slime Climb",
+          "bots": true,
           "text": "Don't look down.",
           "picture": "Slime Climb",
           "colour": "yellow",
@@ -103,6 +223,7 @@
         },
         {
           "name": "Airtime",
+          "bots": true,
           "text": "Stay in the air to fill the bar.",
           "picture": "Airtime",
           "colour": "purple",
@@ -117,6 +238,7 @@
       "shows": [
         {
           "name": "Skyline Stumble Trials",
+          "bots": true,
           "text": "Survive Through 3 Rounds of Skyline Stumble!",
           "picture": "Skyline Stumble",
           "rounds": ["Skyline Stumble"],
@@ -125,6 +247,7 @@
         },
         {
           "name": "Holiday Finals",
+          "bots": true,
           "text": "Two warm-ups, then a final.",
           "picture": "Thin Ice",
           "colour": "purple",
@@ -134,6 +257,7 @@
         },
         {
           "name": "Random Final",
+          "bots": true,
           "text": "A random final.",
           "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3Ml5dnwmfbDgzMLnIy8NsN6qeOHGfYn_F422_iVf0A&s",
           "colour": "purple",
