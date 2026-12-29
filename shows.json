@@ -250,42 +250,6 @@
           "ends": "2021-01-07"
         }
       ]
-    },
-    {
-      "tab": "LIMITED TIME",
-      "title": "LIMITED TIME",
-      "shows": [
-        {
-          "name": "Skyline Stumble Trials",
-          "bots": true,
-          "text": "Survive Through 3 Rounds of Skyline Stumble!",
-          "picture": "Skyline Stumble",
-          "rounds": ["Skyline Stumble"],
-          "starts": "2020-12-27",
-          "ends": "2021-01-07"
-        },
-        {
-          "name": "Holiday Finals",
-          "bots": true,
-          "text": "Two warm-ups, then a final.",
-          "picture": "Thin Ice",
-          "colour": "purple",
-          "rounds": ["Big Fans | Tip Toe", "Tundra Run | Skyline Stumble", "Thin Ice | Hex-A-Gone | Roll Off"],
-          "starts": "2020-12-27",
-          "ends": "2021-01-07"
-        },
-        {
-          "name": "Random Final",
-          "bots": true,
-          "text": "A random final.",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3Ml5dnwmfbDgzMLnIy8NsN6qeOHGfYn_F422_iVf0A&s",
-          "colour": "purple",
-          "random": 1,
-          "kinds": ["final"],
-          "starts": "2020-12-27",
-          "ends": "2021-01-07"
-        }
-      ]
     }
   ]
 }
