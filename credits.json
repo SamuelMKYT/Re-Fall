@@ -4,8 +4,16 @@
     {
       "name": "Project Re-Fall",
       "people": [
-        { "name": "SamuelMK", "role": "Manager and Game Designer" },
-        { "name": "Claude Opus 5.6", "role": "Coding Assistant" }
+        { "name": "SamuelMK", "role": "Owner and Game Designer" },
+        { "name": "Claude Opus 5.6", "role": "Coding Leader" },
+        { "name": "ByZN", "role": "Helped with Physics and Gameplay" }
+      ]
+    },
+    {
+      "name": "Testers",
+      "people": [
+        { "name": "ByZN", "role": "Tester" },
+        { "name": "Dhi_2007", "role": "Tester" }
       ]
     }
   ]
