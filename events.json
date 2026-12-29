@@ -1,0 +1,34 @@
+// Limited time events. The server looks here every 2 minutes; a change counts from the next show on. All times are UTC (Italy: 1 hour later, in summer 2).
+{
+  // Always on, event or not (1 = normal):  "physics": { "fall_forever": false }
+  "physics": { },
+
+  "events": [
+    {
+      "name": "Double Fame Weekend",
+      "on": false,                                  // true switches it on
+      "days": ["saturday", "sunday"],               // leave it out: every day
+      "fame": 2,
+      "kudos": 2
+    },
+    {
+      "name": "360 Dive Party",
+      "on": false,
+      "starts": "2027-01-08T17:00",
+      "ends": "2027-01-10T22:00",
+      "shows": ["Solos"],                           // leave it out: every show
+      "physics": { "dive_turn": 5, "dive": 1.2 }
+    },
+    {
+      "name": "Moon Jump",
+      "on": false,
+      "physics": { "jump": 1.3, "gravity": 0.6 }
+    },
+    {
+      "name": "Classic Fall Guys",
+      "on": false,
+      "physics": { "fall_forever": false }          // the old jump and running, without Fall Forever's
+    }
+  ]
+}
+// "physics" knows:  fall_forever true/false   dive_slide true/false   jump   gravity   speed   dive   dive_turn

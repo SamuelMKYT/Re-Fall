@@ -1,0 +1,11 @@
+// Your names, before the game's own credits (those stay below).
+{
+  "departments": [
+    {
+      "name": "Project Re-Fall",
+      "people": [
+        { "name": "SamuelMK", "role": "Owner" }
+      ]
+    }
+  ]
+}
