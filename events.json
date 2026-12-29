@@ -22,7 +22,7 @@
     {
       "name": "Moon Jump",
       "on": true,
-      "physics": { "jump": 1.7, "gravity": 0.6 }
+      "physics": {"gravity": 0.6 }
     },
     {
       "name": "Classic Fall Guys",
