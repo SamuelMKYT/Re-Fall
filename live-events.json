@@ -1,0 +1,36 @@
+// LIVE EVENTS: the event tab in the menu, with your own challenges, rewards and pictures. The first event that is on is shown.
+// Players see changes the next time they start the game, the server after about 2 minutes. Times are UTC (Italy is 1 hour later, in summer 2).
+//
+//   pictures     links that start with https://   "background" (the big one, 1920x1080), "costume" (see-through .png of the main reward),
+//                "tooltip" (small, next to the tab), "icon" (the points token, small square .png). Leave out the ones you don't have.
+//   challenges   like in challenges.json: "do": play, qualify, lose, win, show    "kind": race, survival, hunt, final, creative
+//                "round": one round's name    "times": how often    "points": what it gives
+//   rewards      "points" needed, and ONE of "item" (ids: shop-items.txt), "kudos", "shards". The server gives them by itself.
+//   A new event needs another "id". Same id = the players keep their progress.
+{
+  "events": [
+    {
+      "on": true,
+      "id": "refall_launch",
+      "title": "Re-Fall Launch Party",
+      "text": "Play, qualify and win to get the rewards!",
+      "starts": "2026-12-29",
+      "ends": "2027-01-12T20:00",
+      "background": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/main/KnockoutMay7.png",
+      "challenges": [
+        { "title": "Warm Up", "text": "Play {0} rounds", "do": "play", "times": 5, "points": 100 },
+        { "title": "On A Roll", "text": "Qualify from {0} rounds", "do": "qualify", "times": 5, "points": 200 },
+        { "title": "Survivor", "text": "Qualify from {0} survival rounds", "do": "qualify", "kind": "survival", "times": 3, "points": 200 },
+        { "title": "Map Maker's Friend", "text": "Play {0} Creative rounds", "do": "play", "kind": "creative", "times": 5, "points": 200 },
+        { "title": "Crown Time", "text": "Win a show", "do": "win", "times": 1, "points": 300 }
+      ],
+      "rewards": [
+        { "points": 100, "kudos": 500 },
+        { "points": 300, "shards": 20 },
+        { "points": 500, "item": "pattern_ss02_34" },
+        { "points": 700, "kudos": 1500 },
+        { "points": 1000, "item": "bottom_ss02_sil_questionmark_01" }
+      ]
+    }
+  ]
+}
