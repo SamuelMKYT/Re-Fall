@@ -183,7 +183,6 @@
           "colour": "blue",
           "random": 99,
           "kinds": ["race", "survival", "hunt", "final"],
-          "endless": false
         }
       ]
     },
