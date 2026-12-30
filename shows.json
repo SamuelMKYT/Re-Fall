@@ -138,7 +138,7 @@
           "random": 3,
           "kinds": ["race", "survival", "hunt", "final", "creative"],
           "creative": "all",
-          "without": ["Creative Testbed", "Welcome To Re-Fall!"]
+          "without": ["Creative Testbed", "Welcome To Re-Fall!, "Golden Aadwark"]
         },
         {
           "name": "Explore",
@@ -179,7 +179,18 @@
           "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/Show_Solos.png",
           "random": 3,
           "kinds": ["race", "survival", "hunt", "final"]
-        }
+        },
+        {
+          "name": "Explore - Classic",
+          "tags": ["chill", "new"],
+          "bots": false,
+          "text": "Play Unity levels continuously until ready to collect rewards.",
+          "picture": "https://raw.githubusercontent.com/SamuelMKYT/Re-Fall/refs/heads/main/Show_Explore_-_Classic.png",
+          "colour": "blue",
+          "random": 99,
+          "kinds": ["race", "survival", "hunt", "final"]
+          "endless": true
+        },
       ]
     },
     {
