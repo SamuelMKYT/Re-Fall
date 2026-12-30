@@ -35,6 +35,12 @@
       "button": "pass"
     },
     {
+      "title": "New Rounds Available In Explore",
+      "header": "Roundpool",
+      "text": "We have refreshed the round selection of explore adding 4 brand-new rounds.",
+      "picture": "https://github.com/SamuelMKYT/Re-Fall/blob/main/ReFallNewRoundsPromo.png",
+    },
+    {
       "title": "LIVE EVENT",
       "header": "TESTING",
       "text": "Welcome to our first LIVE event! We have activated 360 diving and old physics back to the game, give it a shot in Solos now!",
