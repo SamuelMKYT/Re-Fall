@@ -203,6 +203,7 @@
       "shows": [
         {
           "name": "Kraken Slam",
+          "tags": ["new"],
           "bots": false,
           "text": "Avoid Kraken Tentacles and don’t fall into the Water!",
           "picture": "Kraken Slam",
@@ -212,6 +213,7 @@
         },
         {
           "name": "Lily Leapers",
+          "tags": ["new"],
           "bots": false,
           "text": "Use the drums to bounce to the finish line!",
           "picture": "Lily Leapers",
