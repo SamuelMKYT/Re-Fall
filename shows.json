@@ -138,7 +138,7 @@
           "random": 3,
           "kinds": ["race", "survival", "hunt", "final", "creative"],
           "creative": "all",
-          "without": ["Creative Testbed", "Welcome To Re-Fall!, "Golden Aadwark"]
+          "without": ["Creative Testbed", "Welcome To Re-Fall!", "Golden Aadwark"]
         },
         {
           "name": "Explore",
